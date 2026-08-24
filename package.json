@@ -1,0 +1,17 @@
+{
+  "name": "04_typography",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start":"npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch ",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.1",
+    "tailwindcss": "^4.3.1"
+  }
+}
